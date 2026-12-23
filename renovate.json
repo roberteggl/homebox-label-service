@@ -10,8 +10,7 @@
   "semanticCommits": "enabled",
   "labels": ["dependencies"],
   "postUpdateOptions": [
-    "gomodTidy",
-    "gomodUpdateVendor"
+    "gomodTidy"
   ],
   "packageRules": [
     {
