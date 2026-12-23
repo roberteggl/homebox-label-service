@@ -21,7 +21,7 @@
           postInstall = ''
             mv $out/bin/src $out/bin/${name}
           '';
-          vendorHash = "sha256-4g9rD2ENXdpFI5CXVdJCrPQBD9qhbyiqTd79ivppn2M=";
+          vendorHash = "sha256-5gNioiYtxbNxvsZTZVsIH5c7oetKc5h7hfI0EAVyIN4=";
         };
 
         # The desired binary name for packaging.
